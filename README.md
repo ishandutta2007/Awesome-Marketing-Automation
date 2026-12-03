@@ -59,6 +59,7 @@ Below is a curated comparison table of commercial SaaS marketing automation plat
 | ✉️ **[Brevo (Sendinblue)](https://www.brevo.com/)** | Multichannel engagement (email, SMS, chat, WhatsApp) & affordable transactional automation for growing teams. | **~$500M Valuation** / $110M+ ARR | $9/mo (Starter plan for 5,000 email sends/mo) | Free forever plan (300 emails/day, unlimited contacts) |
 | 🎯 **[Customer.io](https://customer.io/)** | Developer-friendly behavioral messaging engine for in-app events, transactional email, push, & custom workflows. | **~$350M Valuation** / $60M+ ARR | $100/mo (Essentials plan for 5,000 profiles & 1M emails/mo) | 14-day free trial (full features, up to 1,000 test profiles) |
 | 🗺️ **[Ortto (Autopilot)](https://ortto.com/)** | Visual customer journey builder combining CDP data, campaign execution, and multi-channel marketing analytics. | **~$150M Valuation** / $25M+ ARR | $99/mo (Professional plan for 2,000 contacts) | 14-day full feature free trial (2,000 contact limit) |
+| 🧭 **[Magistry](https://www.magistry.io/)** | Agents that run marketing automation across email, ads, social and shopping channels from one live data layer of orders, customers and margin; per area you choose approve-first or autopilot, and every action is logged and undoable. | **Early-stage (founded 2026)** / undisclosed | $99/mo (Starter plan, 1,000 AI credits/mo) | Free forever plan (agents propose, you approve; 50 AI credits/mo) |
 
 ---
 
